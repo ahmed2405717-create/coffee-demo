@@ -60,7 +60,8 @@ p{margin:0 0 1rem;color:var(--muted)}
   background:radial-gradient(circle at 30% 30%,rgba(232,180,119,.35),rgba(169,101,47,.08) 70%);
   filter:blur(6px);animation:float 9s ease-in-out infinite;
 }
-.hero-photo{width:100%;max-width:520px;aspect-ratio:4/3;object-fit:cover;border-radius:26px;position:relative;z-index:2;box-shadow:0 26px 60px rgba(0,0,0,.5);border:1px solid var(--line);display:block;margin-inline:auto}
+.hero-art picture{display:block;width:100%}
+.hero-photo{width:100%;max-width:520px;height:auto;max-height:460px;aspect-ratio:4/3;object-fit:cover;border-radius:26px;position:relative;z-index:2;box-shadow:0 26px 60px rgba(0,0,0,.5);border:1px solid var(--line);display:block;margin-inline:auto}
 .badge{
   position:absolute;z-index:3;inset-block-start:6%;inset-inline-start:2%;
   width:88px;height:88px;border-radius:50%;display:grid;place-items:center;text-align:center;
